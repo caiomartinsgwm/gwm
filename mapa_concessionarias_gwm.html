@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_f502ba835595d3622b71fe84ccfa2207 {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_f502ba835595d3622b71fe84ccfa2207" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_f502ba835595d3622b71fe84ccfa2207 = L.map(
+                "map_f502ba835595d3622b71fe84ccfa2207",
+                {
+                    center: [-14.235, -51.9253],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 4,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_38b14884957d751e5a1b69b837f24921 = L.tileLayer(
+                "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 19,
+  "maxNativeZoom": 19,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_38b14884957d751e5a1b69b837f24921.addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var marker_697a942ca3041df5cb1d472b58e69dd5 = L.marker(
+                [-23.5617, -46.5646],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_8f241368a5185c362a1275f072ea2dcf = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1835d3b407c071abae4669f37f7c3ffd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ae131587f298ef628f9b609e4d645777 = $(`<div id="html_ae131587f298ef628f9b609e4d645777" style="width: 100.0%; height: 100.0%;"><b>Toriba (Anália Franco)</b><br>R. Euclides Pacheco, 836 – Vila Gomes Cardim, São Paulo/SP<br>Tel: (11) 3990-4060</div>`)[0];
+                popup_1835d3b407c071abae4669f37f7c3ffd.setContent(html_ae131587f298ef628f9b609e4d645777);
+            
+        
+
+        marker_697a942ca3041df5cb1d472b58e69dd5.bindPopup(popup_1835d3b407c071abae4669f37f7c3ffd)
+        ;
+
+        
+    
+    
+                marker_697a942ca3041df5cb1d472b58e69dd5.setIcon(icon_8f241368a5185c362a1275f072ea2dcf);
+            
+    
+            var marker_d98de1680e2c164adb268505461c6fc2 = L.marker(
+                [-23.5825, -46.6769],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_728b4913ea187d57c85231a9aee6851f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_15a151f99643a4cbcb41f2480f470217 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_97477aab643ca2bafb1ff978f24d5b68 = $(`<div id="html_97477aab643ca2bafb1ff978f24d5b68" style="width: 100.0%; height: 100.0%;"><b>Carrera (Europa)</b><br>Av. Europa, 68 – Jardim Europa, São Paulo/SP<br>Tel: (11) 4003-7213</div>`)[0];
+                popup_15a151f99643a4cbcb41f2480f470217.setContent(html_97477aab643ca2bafb1ff978f24d5b68);
+            
+        
+
+        marker_d98de1680e2c164adb268505461c6fc2.bindPopup(popup_15a151f99643a4cbcb41f2480f470217)
+        ;
+
+        
+    
+    
+                marker_d98de1680e2c164adb268505461c6fc2.setIcon(icon_728b4913ea187d57c85231a9aee6851f);
+            
+    
+            var marker_e6014fc2db4879c3b44456965d97ed89 = L.marker(
+                [-23.6023, -46.7208],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_db669300169fe5caf5ff2fca07762026 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_1e108695b5eb481b7b05456299433065 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1aeb68394a29366b4572e34e04fc21a4 = $(`<div id="html_1aeb68394a29366b4572e34e04fc21a4" style="width: 100.0%; height: 100.0%;"><b>Carrera (Francisco Morato)</b><br>Av. Prof. Francisco Morato, 5825 – Vila Sônia, São Paulo/SP<br>Tel: (11) 5554-2020</div>`)[0];
+                popup_1e108695b5eb481b7b05456299433065.setContent(html_1aeb68394a29366b4572e34e04fc21a4);
+            
+        
+
+        marker_e6014fc2db4879c3b44456965d97ed89.bindPopup(popup_1e108695b5eb481b7b05456299433065)
+        ;
+
+        
+    
+    
+                marker_e6014fc2db4879c3b44456965d97ed89.setIcon(icon_db669300169fe5caf5ff2fca07762026);
+            
+    
+            var marker_84d822a1583727d3310fca81f7c960d2 = L.marker(
+                [-23.4628, -46.5333],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_ab336b2f84a7f8d154e2f1ac726166d8 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7faf2567bc1b74d0eae8a56c1c340f5b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_434323ada20efd69975dcc3f0fc0d781 = $(`<div id="html_434323ada20efd69975dcc3f0fc0d781" style="width: 100.0%; height: 100.0%;"><b>Original (Guarulhos)</b><br>Av. Antônio de Souza, 736 – Jardim Santa Francisca, Guarulhos/SP<br>Tel: (11) 5128-0465</div>`)[0];
+                popup_7faf2567bc1b74d0eae8a56c1c340f5b.setContent(html_434323ada20efd69975dcc3f0fc0d781);
+            
+        
+
+        marker_84d822a1583727d3310fca81f7c960d2.bindPopup(popup_7faf2567bc1b74d0eae8a56c1c340f5b)
+        ;
+
+        
+    
+    
+                marker_84d822a1583727d3310fca81f7c960d2.setIcon(icon_ab336b2f84a7f8d154e2f1ac726166d8);
+            
+    
+            var marker_8c91bcafd01227ae944b3b04033a9141 = L.marker(
+                [-19.9312, -44.0539],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_39ec53a892bfc6779d2eb79824a8991f = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_89ce3204e89b6eb857cd35174c902cf4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2811ff414e3bf92e7041fc3a4293eec7 = $(`<div id="html_2811ff414e3bf92e7041fc3a4293eec7" style="width: 100.0%; height: 100.0%;"><b>Grupo Bamaq (Contagem)</b><br>Av. Babita Camargos, 1295 – Shopping do Avião, Contagem/MG<br>Tel: —</div>`)[0];
+                popup_89ce3204e89b6eb857cd35174c902cf4.setContent(html_2811ff414e3bf92e7041fc3a4293eec7);
+            
+        
+
+        marker_8c91bcafd01227ae944b3b04033a9141.bindPopup(popup_89ce3204e89b6eb857cd35174c902cf4)
+        ;
+
+        
+    
+    
+                marker_8c91bcafd01227ae944b3b04033a9141.setIcon(icon_39ec53a892bfc6779d2eb79824a8991f);
+            
+    
+            var marker_4e2194a6ebaa4928160a6a2bb9718494 = L.marker(
+                [-23.6465, -46.5426],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_ce497dfe48814f00c96267cad97f49dd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_7f0fc53992e54abfb95565df9936745f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_061ef8c67b44c66042015bf8e7616df6 = $(`<div id="html_061ef8c67b44c66042015bf8e7616df6" style="width: 100.0%; height: 100.0%;"><b>Toriba (Santo André)</b><br>Av. Dom Pedro II, 2342 – Campestre, Santo André/SP<br>Tel: (11) 99470-8297</div>`)[0];
+                popup_7f0fc53992e54abfb95565df9936745f.setContent(html_061ef8c67b44c66042015bf8e7616df6);
+            
+        
+
+        marker_4e2194a6ebaa4928160a6a2bb9718494.bindPopup(popup_7f0fc53992e54abfb95565df9936745f)
+        ;
+
+        
+    
+    
+                marker_4e2194a6ebaa4928160a6a2bb9718494.setIcon(icon_ce497dfe48814f00c96267cad97f49dd);
+            
+    
+            var marker_415a713b836fc2298628cfc871ddb46b = L.marker(
+                [-22.2306, -45.9369],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_470c8b587d519c35087bb0dbd51a86a7 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_5686e94cd1cdceaa44c4e49498981d2e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dfd2489b9981f49db9fa6572b8f1710d = $(`<div id="html_dfd2489b9981f49db9fa6572b8f1710d" style="width: 100.0%; height: 100.0%;"><b>GWM Euroville (Pouso Alegre)</b><br>Pouso Alegre/MG<br>Tel: —</div>`)[0];
+                popup_5686e94cd1cdceaa44c4e49498981d2e.setContent(html_dfd2489b9981f49db9fa6572b8f1710d);
+            
+        
+
+        marker_415a713b836fc2298628cfc871ddb46b.bindPopup(popup_5686e94cd1cdceaa44c4e49498981d2e)
+        ;
+
+        
+    
+    
+                marker_415a713b836fc2298628cfc871ddb46b.setIcon(icon_470c8b587d519c35087bb0dbd51a86a7);
+            
+    
+            var marker_68ad2759220eadc53b78e1fe6f0b62d1 = L.marker(
+                [-23.5733, -46.6931],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_efe715b354c4db20d5f931ef8bd2263d = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_07c6545824fbb62f1b084b510754f780 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a1b2ba3c119335ef1db4a507dfc7b29 = $(`<div id="html_1a1b2ba3c119335ef1db4a507dfc7b29" style="width: 100.0%; height: 100.0%;"><b>Carrera (Shopping Eldorado)</b><br>Av. Rebouças, 3970 – Pinheiros, São Paulo/SP<br>Tel: (11) 4003-7213</div>`)[0];
+                popup_07c6545824fbb62f1b084b510754f780.setContent(html_1a1b2ba3c119335ef1db4a507dfc7b29);
+            
+        
+
+        marker_68ad2759220eadc53b78e1fe6f0b62d1.bindPopup(popup_07c6545824fbb62f1b084b510754f780)
+        ;
+
+        
+    
+    
+                marker_68ad2759220eadc53b78e1fe6f0b62d1.setIcon(icon_efe715b354c4db20d5f931ef8bd2263d);
+            
+    
+            var marker_f65750e2b19b6f08fa33e7d0e6331a74 = L.marker(
+                [-23.5386, -46.6753],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_da8eeac903b1d668ca4bfe170022dd2b = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_0714b1913e50c94202342af72be1963d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c227262e7625446176694a941583fe6a = $(`<div id="html_c227262e7625446176694a941583fe6a" style="width: 100.0%; height: 100.0%;"><b>DAHRUJ (Perdizes)</b><br>Av. Sumaré, 1246 – Perdizes, São Paulo/SP<br>Tel: (11) 5283-4030</div>`)[0];
+                popup_0714b1913e50c94202342af72be1963d.setContent(html_c227262e7625446176694a941583fe6a);
+            
+        
+
+        marker_f65750e2b19b6f08fa33e7d0e6331a74.bindPopup(popup_0714b1913e50c94202342af72be1963d)
+        ;
+
+        
+    
+    
+                marker_f65750e2b19b6f08fa33e7d0e6331a74.setIcon(icon_da8eeac903b1d668ca4bfe170022dd2b);
+            
+    
+            var marker_cca16a2761af6db193092977f906ffba = L.marker(
+                [-23.53, -47.135],
+                {
+}
+            ).addTo(map_f502ba835595d3622b71fe84ccfa2207);
+        
+    
+            var icon_ebf2547b4264ded861c634ac60b2cd03 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "blue",
+  "iconColor": "white",
+  "icon": "info-sign",
+  "prefix": "glyphicon",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_49737e2ed1bac01cfeaaa9fd31fa298d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_beddb7ec1688f4757ca65d828a992986 = $(`<div id="html_beddb7ec1688f4757ca65d828a992986" style="width: 100.0%; height: 100.0%;"><b>Germânica (Outlet Catarina)</b><br>Rua Rafael Dias Costa, 140 – Dona Catarina, São Roque/SP<br>Tel: (19) 4042-6804</div>`)[0];
+                popup_49737e2ed1bac01cfeaaa9fd31fa298d.setContent(html_beddb7ec1688f4757ca65d828a992986);
+            
+        
+
+        marker_cca16a2761af6db193092977f906ffba.bindPopup(popup_49737e2ed1bac01cfeaaa9fd31fa298d)
+        ;
+
+        
+    
+    
+                marker_cca16a2761af6db193092977f906ffba.setIcon(icon_ebf2547b4264ded861c634ac60b2cd03);
+            
+</script>
+</html>
